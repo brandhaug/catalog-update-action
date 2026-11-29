@@ -35,6 +35,8 @@
     "start": "bun src/main.ts",
     "dry-run": "bun src/main.ts --dry-run",
     "test": "bun test",
+    "test:changed": "bun test --changed",
+    "test:branch": "bun test --changed=origin/master",
     "lint": "bunx oxlint --type-aware src/ test/",
     "fmt": "bunx oxfmt src/",
     "fmt:check": "bunx oxfmt --check src/",

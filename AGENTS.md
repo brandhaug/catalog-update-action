@@ -15,12 +15,16 @@ bun install        # Install deps; runs `prepare` which enables the .githooks pr
 bun run start      # Run the action locally (bun src/main.ts)
 bun run dry-run    # Preview updates without creating PRs
 bun test           # Run all tests (bun:test)
+bun run test:changed  # Tests affected by uncommitted edits (bun test --changed)
+bun run test:branch   # Tests affected versus origin/master
 bun run lint       # oxlint --type-aware src/
 bun run fmt        # oxfmt src/
 bun run fmt:check  # oxfmt --check src/
 ```
 
 Entry point: `src/main.ts`.
+
+After a change, run `bun run test:changed`; before opening a PR, run `bun run test:branch`. Run the full `bun test` once before finishing; CI always runs the full suite.
 
 ## Linting & Formatting
 
