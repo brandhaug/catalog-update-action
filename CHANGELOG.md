@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.16](https://github.com/brandhaug/catalog-update-action/compare/catalog-update-action-v1.0.15...catalog-update-action-v1.0.16) (2026-12-04)
+
+
+### Miscellaneous
+
+* **deps:** bump oxc dependencies ([#93](https://github.com/brandhaug/catalog-update-action/issues/93)) ([45277a3](https://github.com/brandhaug/catalog-update-action/commit/45277a3ae2de24a7a048eddd8211fa5c9a0c8013))
+* **deps:** bump oxc dependencies ([#98](https://github.com/brandhaug/catalog-update-action/issues/98)) ([9f698a0](https://github.com/brandhaug/catalog-update-action/commit/9f698a09bd369095db72261c76c8717524d7abd3))
+* **deps:** bump oxlint-tsgolint from 7.0.2008 to 7.0.2009 ([#96](https://github.com/brandhaug/catalog-update-action/issues/96)) ([f1c5be7](https://github.com/brandhaug/catalog-update-action/commit/f1c5be78c9a8295a2e7f78402551ff17d317ecf5))
+* **test:** run only affected tests with --changed ([#95](https://github.com/brandhaug/catalog-update-action/issues/95)) ([f1f9f45](https://github.com/brandhaug/catalog-update-action/commit/f1f9f45a9f6e3a6bfd1cf90bd1eb551c4f9db6df))
+
 ## [1.0.15](https://github.com/brandhaug/catalog-update-action/compare/catalog-update-action-v1.0.14...catalog-update-action-v1.0.15) (2026-11-24)
 
 
